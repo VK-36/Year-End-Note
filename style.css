@@ -15,9 +15,15 @@ body { margin: 0; background: #10182d; }
 }
 @keyframes twinkle { from { opacity: .15; } to { opacity: .9; } }
 .moon {
-  position: absolute; top: 9%; left: 50%; transform: translateX(-50%);
-  width: 62px; height: 62px; border-radius: 50%; background: #f6e6bd;
-  box-shadow: 0 0 35px #e9c67b55;
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  width: 80px;
+  height: 80px;
+  transform: translateX(-50%) rotate(-15deg);
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: -12px 10px 0 0 #f7e6b5;
 }
 .content { position: relative; z-index: 1; width: min(92%, 650px); padding: 100px 0 45px; text-align: center; }
 .date { color: #d4af6a; letter-spacing: .35em; font: 11px Georgia, serif; }
