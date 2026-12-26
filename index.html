@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -15,16 +16,23 @@
     <p class="date">31 · 12 · 2026</p>
     <h1>Before this year ends<span>...</span></h1>
     <p class="subtitle">There is something I wanted to tell you.</p>
-    <button class="envelope" id="openLetter" aria-label="Open my letter">
+
+    <button class="envelope" id="openLetter"
+      aria-label="Open my letter"
+      onclick="window.location.href='letter.html'">
       <span class="back"></span>
       <span class="paper"></span>
       <span class="front"></span>
       <span class="flap"></span>
       <span class="seal">✦</span>
     </button>
-    <button class="open-button" id="openText">Open my letter</button>
+
+    <button class="open-button" id="openText"
+      onclick="window.location.href='letter.html'">
+      Open my letter
+    </button>
+
   </section>
 </main>
-<script src="script.js"></script>
 </body>
 </html>
